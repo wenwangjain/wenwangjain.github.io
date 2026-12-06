@@ -1,12 +1,12 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>From Data to AI Engineering: A Practical Exploration – LLM Fine-Tuning</title>
-    <link>http://localhost:1313/tags/llm-fine-tuning/</link>
+    <link>https://wenwangjain.github.io/tags/llm-fine-tuning/</link>
     <description>Recent content in LLM Fine-Tuning on From Data to AI Engineering: A Practical Exploration</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     
-	  <atom:link href="http://localhost:1313/tags/llm-fine-tuning/index.xml" rel="self" type="application/rss+xml" />
+	  <atom:link href="https://wenwangjain.github.io/tags/llm-fine-tuning/index.xml" rel="self" type="application/rss+xml" />
     
     
       
@@ -16,10 +16,10 @@
     
     <item>
       <title>Fine-Tuning an LLM for Healthcare</title>
-      <link>http://localhost:1313/competition-event/cognitive-ai/llm-fine-tuning/fine-tuning-an-llm-for-healthcare/</link>
+      <link>https://wenwangjain.github.io/competition-event/cognitive-ai/llm-fine-tuning/fine-tuning-an-llm-for-healthcare/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       
-      <guid>http://localhost:1313/competition-event/cognitive-ai/llm-fine-tuning/fine-tuning-an-llm-for-healthcare/</guid>
+      <guid>https://wenwangjain.github.io/competition-event/cognitive-ai/llm-fine-tuning/fine-tuning-an-llm-for-healthcare/</guid>
       <description>
         
         

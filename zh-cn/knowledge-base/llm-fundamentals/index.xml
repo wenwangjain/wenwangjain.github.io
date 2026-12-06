@@ -1,12 +1,12 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>从数据到AI工程的实战探索 – 🧠 大模型基础</title>
-    <link>http://localhost:1313/zh-cn/knowledge-base/llm-fundamentals/</link>
+    <link>https://wenwangjain.github.io/zh-cn/knowledge-base/llm-fundamentals/</link>
     <description>Recent content in 🧠 大模型基础 on 从数据到AI工程的实战探索</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>zh-cn</language>
     
-	  <atom:link href="http://localhost:1313/zh-cn/knowledge-base/llm-fundamentals/index.xml" rel="self" type="application/rss+xml" />
+	  <atom:link href="https://wenwangjain.github.io/zh-cn/knowledge-base/llm-fundamentals/index.xml" rel="self" type="application/rss+xml" />
     
     
       
@@ -16,10 +16,10 @@
     
     <item>
       <title>🧠 大模型基础 · 学习大纲</title>
-      <link>http://localhost:1313/zh-cn/knowledge-base/llm-fundamentals/overview/</link>
+      <link>https://wenwangjain.github.io/zh-cn/knowledge-base/llm-fundamentals/overview/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       
-      <guid>http://localhost:1313/zh-cn/knowledge-base/llm-fundamentals/overview/</guid>
+      <guid>https://wenwangjain.github.io/zh-cn/knowledge-base/llm-fundamentals/overview/</guid>
       <description>
         
         

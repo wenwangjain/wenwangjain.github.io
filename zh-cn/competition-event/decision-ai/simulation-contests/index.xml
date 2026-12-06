@@ -1,12 +1,12 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>从数据到AI工程的实战探索 – 模拟竞赛</title>
-    <link>http://localhost:1313/zh-cn/competition-event/decision-ai/simulation-contests/</link>
+    <link>https://wenwangjain.github.io/zh-cn/competition-event/decision-ai/simulation-contests/</link>
     <description>Recent content in 模拟竞赛 on 从数据到AI工程的实战探索</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>zh-cn</language>
     
-	  <atom:link href="http://localhost:1313/zh-cn/competition-event/decision-ai/simulation-contests/index.xml" rel="self" type="application/rss+xml" />
+	  <atom:link href="https://wenwangjain.github.io/zh-cn/competition-event/decision-ai/simulation-contests/index.xml" rel="self" type="application/rss+xml" />
     
     
       
@@ -16,10 +16,10 @@
     
     <item>
       <title>Kaggle 量化交易策略模拟</title>
-      <link>http://localhost:1313/zh-cn/competition-event/decision-ai/simulation-contests/kaggle-quantitative-trading-simulation/</link>
+      <link>https://wenwangjain.github.io/zh-cn/competition-event/decision-ai/simulation-contests/kaggle-quantitative-trading-simulation/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       
-      <guid>http://localhost:1313/zh-cn/competition-event/decision-ai/simulation-contests/kaggle-quantitative-trading-simulation/</guid>
+      <guid>https://wenwangjain.github.io/zh-cn/competition-event/decision-ai/simulation-contests/kaggle-quantitative-trading-simulation/</guid>
       <description>
         
         

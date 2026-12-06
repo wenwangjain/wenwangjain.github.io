@@ -1,12 +1,12 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>From Data to AI Engineering: A Practical Exploration – Inference &amp; Deployment</title>
-    <link>http://localhost:1313/competition-event/cognitive-ai/model-serving/</link>
+    <link>https://wenwangjain.github.io/competition-event/cognitive-ai/model-serving/</link>
     <description>Recent content in Inference &amp; Deployment on From Data to AI Engineering: A Practical Exploration</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     
-	  <atom:link href="http://localhost:1313/competition-event/cognitive-ai/model-serving/index.xml" rel="self" type="application/rss+xml" />
+	  <atom:link href="https://wenwangjain.github.io/competition-event/cognitive-ai/model-serving/index.xml" rel="self" type="application/rss+xml" />
     
     
       
@@ -16,10 +16,10 @@
     
     <item>
       <title>On-Device Small Model</title>
-      <link>http://localhost:1313/competition-event/projects/on-device-small-model/</link>
+      <link>https://wenwangjain.github.io/competition-event/projects/on-device-small-model/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       
-      <guid>http://localhost:1313/competition-event/projects/on-device-small-model/</guid>
+      <guid>https://wenwangjain.github.io/competition-event/projects/on-device-small-model/</guid>
       <description>
         
         
@@ -69,10 +69,10 @@
     
     <item>
       <title>Inference Serving</title>
-      <link>http://localhost:1313/competition-event/projects/inference-serving/</link>
+      <link>https://wenwangjain.github.io/competition-event/projects/inference-serving/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       
-      <guid>http://localhost:1313/competition-event/projects/inference-serving/</guid>
+      <guid>https://wenwangjain.github.io/competition-event/projects/inference-serving/</guid>
       <description>
         
         
@@ -122,10 +122,10 @@
     
     <item>
       <title>Edge Deployment</title>
-      <link>http://localhost:1313/competition-event/projects/edge-deployment/</link>
+      <link>https://wenwangjain.github.io/competition-event/projects/edge-deployment/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       
-      <guid>http://localhost:1313/competition-event/projects/edge-deployment/</guid>
+      <guid>https://wenwangjain.github.io/competition-event/projects/edge-deployment/</guid>
       <description>
         
         

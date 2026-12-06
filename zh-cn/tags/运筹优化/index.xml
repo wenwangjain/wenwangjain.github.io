@@ -1,12 +1,12 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>从数据到AI工程的实战探索 – 运筹优化</title>
-    <link>http://localhost:1313/zh-cn/tags/%E8%BF%90%E7%AD%B9%E4%BC%98%E5%8C%96/</link>
+    <link>https://wenwangjain.github.io/zh-cn/tags/%E8%BF%90%E7%AD%B9%E4%BC%98%E5%8C%96/</link>
     <description>Recent content in 运筹优化 on 从数据到AI工程的实战探索</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>zh-cn</language>
     
-	  <atom:link href="http://localhost:1313/zh-cn/tags/%E8%BF%90%E7%AD%B9%E4%BC%98%E5%8C%96/index.xml" rel="self" type="application/rss+xml" />
+	  <atom:link href="https://wenwangjain.github.io/zh-cn/tags/%E8%BF%90%E7%AD%B9%E4%BC%98%E5%8C%96/index.xml" rel="self" type="application/rss+xml" />
     
     
       
@@ -16,10 +16,10 @@
     
     <item>
       <title>仓储物流智能调度算法</title>
-      <link>http://localhost:1313/zh-cn/competition-event/decision-ai/operations-optimization/intelligent-warehouse-scheduling/</link>
+      <link>https://wenwangjain.github.io/zh-cn/competition-event/decision-ai/operations-optimization/intelligent-warehouse-scheduling/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       
-      <guid>http://localhost:1313/zh-cn/competition-event/decision-ai/operations-optimization/intelligent-warehouse-scheduling/</guid>
+      <guid>https://wenwangjain.github.io/zh-cn/competition-event/decision-ai/operations-optimization/intelligent-warehouse-scheduling/</guid>
       <description>
         
         
@@ -67,10 +67,10 @@
     
     <item>
       <title>拍卖机制设计与定价策略</title>
-      <link>http://localhost:1313/zh-cn/competition-event/decision-ai/operations-optimization/auction-mechanism-design-and-pricing/</link>
+      <link>https://wenwangjain.github.io/zh-cn/competition-event/decision-ai/operations-optimization/auction-mechanism-design-and-pricing/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       
-      <guid>http://localhost:1313/zh-cn/competition-event/decision-ai/operations-optimization/auction-mechanism-design-and-pricing/</guid>
+      <guid>https://wenwangjain.github.io/zh-cn/competition-event/decision-ai/operations-optimization/auction-mechanism-design-and-pricing/</guid>
       <description>
         
         

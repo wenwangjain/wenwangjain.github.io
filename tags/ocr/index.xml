@@ -1,12 +1,12 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>From Data to AI Engineering: A Practical Exploration – OCR</title>
-    <link>http://localhost:1313/tags/ocr/</link>
+    <link>https://wenwangjain.github.io/tags/ocr/</link>
     <description>Recent content in OCR on From Data to AI Engineering: A Practical Exploration</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     
-	  <atom:link href="http://localhost:1313/tags/ocr/index.xml" rel="self" type="application/rss+xml" />
+	  <atom:link href="https://wenwangjain.github.io/tags/ocr/index.xml" rel="self" type="application/rss+xml" />
     
     
       
@@ -16,10 +16,10 @@
     
     <item>
       <title>OCR for Invoices and ID Documents</title>
-      <link>http://localhost:1313/competition-event/perception-ai/ocr/ocr-for-invoices-and-id-documents/</link>
+      <link>https://wenwangjain.github.io/competition-event/perception-ai/ocr/ocr-for-invoices-and-id-documents/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       
-      <guid>http://localhost:1313/competition-event/perception-ai/ocr/ocr-for-invoices-and-id-documents/</guid>
+      <guid>https://wenwangjain.github.io/competition-event/perception-ai/ocr/ocr-for-invoices-and-id-documents/</guid>
       <description>
         
         

@@ -1,12 +1,12 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>从数据到AI工程的实战探索 – 目标检测</title>
-    <link>http://localhost:1313/zh-cn/tags/%E7%9B%AE%E6%A0%87%E6%A3%80%E6%B5%8B/</link>
+    <link>https://wenwangjain.github.io/zh-cn/tags/%E7%9B%AE%E6%A0%87%E6%A3%80%E6%B5%8B/</link>
     <description>Recent content in 目标检测 on 从数据到AI工程的实战探索</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>zh-cn</language>
     
-	  <atom:link href="http://localhost:1313/zh-cn/tags/%E7%9B%AE%E6%A0%87%E6%A3%80%E6%B5%8B/index.xml" rel="self" type="application/rss+xml" />
+	  <atom:link href="https://wenwangjain.github.io/zh-cn/tags/%E7%9B%AE%E6%A0%87%E6%A3%80%E6%B5%8B/index.xml" rel="self" type="application/rss+xml" />
     
     
       
@@ -16,10 +16,10 @@
     
     <item>
       <title>工业缺陷质检 YOLO 模型</title>
-      <link>http://localhost:1313/zh-cn/competition-event/perception-ai/object-detection/yolo-model-for-industrial-defect-inspection/</link>
+      <link>https://wenwangjain.github.io/zh-cn/competition-event/perception-ai/object-detection/yolo-model-for-industrial-defect-inspection/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       
-      <guid>http://localhost:1313/zh-cn/competition-event/perception-ai/object-detection/yolo-model-for-industrial-defect-inspection/</guid>
+      <guid>https://wenwangjain.github.io/zh-cn/competition-event/perception-ai/object-detection/yolo-model-for-industrial-defect-inspection/</guid>
       <description>
         
         

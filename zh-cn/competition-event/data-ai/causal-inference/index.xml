@@ -1,12 +1,12 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>从数据到AI工程的实战探索 – 因果推断</title>
-    <link>http://localhost:1313/zh-cn/competition-event/data-ai/causal-inference/</link>
+    <link>https://wenwangjain.github.io/zh-cn/competition-event/data-ai/causal-inference/</link>
     <description>Recent content in 因果推断 on 从数据到AI工程的实战探索</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>zh-cn</language>
     
-	  <atom:link href="http://localhost:1313/zh-cn/competition-event/data-ai/causal-inference/index.xml" rel="self" type="application/rss+xml" />
+	  <atom:link href="https://wenwangjain.github.io/zh-cn/competition-event/data-ai/causal-inference/index.xml" rel="self" type="application/rss+xml" />
     
     
       
@@ -16,10 +16,10 @@
     
     <item>
       <title>电商转化率断崖下降归因</title>
-      <link>http://localhost:1313/zh-cn/competition-event/data-ai/causal-inference/attribution-of-a-sharp-drop-in-e-commerce-conversion/</link>
+      <link>https://wenwangjain.github.io/zh-cn/competition-event/data-ai/causal-inference/attribution-of-a-sharp-drop-in-e-commerce-conversion/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       
-      <guid>http://localhost:1313/zh-cn/competition-event/data-ai/causal-inference/attribution-of-a-sharp-drop-in-e-commerce-conversion/</guid>
+      <guid>https://wenwangjain.github.io/zh-cn/competition-event/data-ai/causal-inference/attribution-of-a-sharp-drop-in-e-commerce-conversion/</guid>
       <description>
         
         

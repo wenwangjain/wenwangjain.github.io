@@ -1,12 +1,12 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>From Data to AI Engineering: A Practical Exploration – Information Extraction</title>
-    <link>http://localhost:1313/competition-event/cognitive-ai/information-extraction/</link>
+    <link>https://wenwangjain.github.io/competition-event/cognitive-ai/information-extraction/</link>
     <description>Recent content in Information Extraction on From Data to AI Engineering: A Practical Exploration</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     
-	  <atom:link href="http://localhost:1313/competition-event/cognitive-ai/information-extraction/index.xml" rel="self" type="application/rss+xml" />
+	  <atom:link href="https://wenwangjain.github.io/competition-event/cognitive-ai/information-extraction/index.xml" rel="self" type="application/rss+xml" />
     
     
       
@@ -16,10 +16,10 @@
     
     <item>
       <title>Key Information Extraction from Bidding Documents</title>
-      <link>http://localhost:1313/competition-event/cognitive-ai/information-extraction/key-information-extraction-from-bidding-documents/</link>
+      <link>https://wenwangjain.github.io/competition-event/cognitive-ai/information-extraction/key-information-extraction-from-bidding-documents/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       
-      <guid>http://localhost:1313/competition-event/cognitive-ai/information-extraction/key-information-extraction-from-bidding-documents/</guid>
+      <guid>https://wenwangjain.github.io/competition-event/cognitive-ai/information-extraction/key-information-extraction-from-bidding-documents/</guid>
       <description>
         
         
@@ -67,10 +67,10 @@
     
     <item>
       <title>Structured Extraction</title>
-      <link>http://localhost:1313/competition-event/projects/structured-extraction/</link>
+      <link>https://wenwangjain.github.io/competition-event/projects/structured-extraction/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       
-      <guid>http://localhost:1313/competition-event/projects/structured-extraction/</guid>
+      <guid>https://wenwangjain.github.io/competition-event/projects/structured-extraction/</guid>
       <description>
         
         
