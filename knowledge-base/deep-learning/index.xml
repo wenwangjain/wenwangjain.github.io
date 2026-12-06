@@ -1,0 +1,40 @@
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>From Data to AI Engineering: A Practical Exploration – 🧬 Deep Learning</title>
+    <link>http://localhost:1313/knowledge-base/deep-learning/</link>
+    <description>Recent content in 🧬 Deep Learning on From Data to AI Engineering: A Practical Exploration</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en</language>
+    
+	  <atom:link href="http://localhost:1313/knowledge-base/deep-learning/index.xml" rel="self" type="application/rss+xml" />
+    
+    
+      
+        
+      
+    
+    
+    <item>
+      <title>🧬 Deep Learning · Study Outline</title>
+      <link>http://localhost:1313/knowledge-base/deep-learning/overview/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/knowledge-base/deep-learning/overview/</guid>
+      <description>
+        
+        
+        &lt;h2&gt;Core Topics&lt;span class=&#34;hx:absolute hx:-mt-20&#34; id=&#34;core-topics&#34;&gt;&lt;/span&gt;
+    &lt;a href=&#34;#core-topics&#34; class=&#34;subheading-anchor&#34; aria-label=&#34;Permalink for this section&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;Neural networks and backpropagation&lt;/li&gt;
+&lt;li&gt;CNN, RNN and Transformer&lt;/li&gt;
+&lt;li&gt;Training techniques: regularization and learning rate&lt;/li&gt;
+&lt;li&gt;Hands-on PyTorch&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;How to Learn&lt;span class=&#34;hx:absolute hx:-mt-20&#34; id=&#34;how-to-learn&#34;&gt;&lt;/span&gt;
+    &lt;a href=&#34;#how-to-learn&#34; class=&#34;subheading-anchor&#34; aria-label=&#34;Permalink for this section&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;Follow the topics in order and pair each one with a small runnable experiment, then pick a matching project from the Projects section.&lt;/p&gt;
+
+      </description>
+    </item>
+    
+  </channel>
+</rss>

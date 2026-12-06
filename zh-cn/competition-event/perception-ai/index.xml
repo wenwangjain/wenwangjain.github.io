@@ -1,0 +1,96 @@
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>从数据到AI工程的实战探索 – 👁️ 感知智能</title>
+    <link>http://localhost:1313/zh-cn/competition-event/perception-ai/</link>
+    <description>Recent content in 👁️ 感知智能 on 从数据到AI工程的实战探索</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>zh-cn</language>
+    
+	  <atom:link href="http://localhost:1313/zh-cn/competition-event/perception-ai/index.xml" rel="self" type="application/rss+xml" />
+    
+    
+      
+        
+      
+    
+    
+    <item>
+      <title>图像识别</title>
+      <link>http://localhost:1313/zh-cn/competition-event/perception-ai/image-recognition/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/zh-cn/competition-event/perception-ai/image-recognition/</guid>
+      <description>
+        
+        
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>目标检测</title>
+      <link>http://localhost:1313/zh-cn/competition-event/perception-ai/object-detection/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/zh-cn/competition-event/perception-ai/object-detection/</guid>
+      <description>
+        
+        
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>图像分割</title>
+      <link>http://localhost:1313/zh-cn/competition-event/perception-ai/image-segmentation/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/zh-cn/competition-event/perception-ai/image-segmentation/</guid>
+      <description>
+        
+        
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>文本识别</title>
+      <link>http://localhost:1313/zh-cn/competition-event/perception-ai/ocr/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/zh-cn/competition-event/perception-ai/ocr/</guid>
+      <description>
+        
+        
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>视频理解</title>
+      <link>http://localhost:1313/zh-cn/competition-event/perception-ai/video-understanding/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/zh-cn/competition-event/perception-ai/video-understanding/</guid>
+      <description>
+        
+        
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>语音识别(ASR)</title>
+      <link>http://localhost:1313/zh-cn/competition-event/perception-ai/speech-recognition-asr/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/zh-cn/competition-event/perception-ai/speech-recognition-asr/</guid>
+      <description>
+        
+        
+        
+      </description>
+    </item>
+    
+  </channel>
+</rss>

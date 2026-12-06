@@ -1,0 +1,70 @@
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>从数据到AI工程的实战探索 – ♟️ 决策智能</title>
+    <link>http://localhost:1313/zh-cn/competition-event/decision-ai/</link>
+    <description>Recent content in ♟️ 决策智能 on 从数据到AI工程的实战探索</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>zh-cn</language>
+    
+	  <atom:link href="http://localhost:1313/zh-cn/competition-event/decision-ai/index.xml" rel="self" type="application/rss+xml" />
+    
+    
+      
+        
+      
+    
+    
+    <item>
+      <title>强化学习</title>
+      <link>http://localhost:1313/zh-cn/competition-event/decision-ai/reinforcement-learning/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/zh-cn/competition-event/decision-ai/reinforcement-learning/</guid>
+      <description>
+        
+        
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>运筹优化</title>
+      <link>http://localhost:1313/zh-cn/competition-event/decision-ai/operations-optimization/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/zh-cn/competition-event/decision-ai/operations-optimization/</guid>
+      <description>
+        
+        
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>规划调度</title>
+      <link>http://localhost:1313/zh-cn/competition-event/decision-ai/planning-scheduling/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/zh-cn/competition-event/decision-ai/planning-scheduling/</guid>
+      <description>
+        
+        
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>模拟竞赛</title>
+      <link>http://localhost:1313/zh-cn/competition-event/decision-ai/simulation-contests/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/zh-cn/competition-event/decision-ai/simulation-contests/</guid>
+      <description>
+        
+        
+        
+      </description>
+    </item>
+    
+  </channel>
+</rss>

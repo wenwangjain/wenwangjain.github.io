@@ -1,0 +1,109 @@
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>从数据到AI工程的实战探索 – 📊 数据智能</title>
+    <link>http://localhost:1313/zh-cn/competition-event/data-ai/</link>
+    <description>Recent content in 📊 数据智能 on 从数据到AI工程的实战探索</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>zh-cn</language>
+    
+	  <atom:link href="http://localhost:1313/zh-cn/competition-event/data-ai/index.xml" rel="self" type="application/rss+xml" />
+    
+    
+      
+        
+      
+    
+    
+    <item>
+      <title>数据可视化</title>
+      <link>http://localhost:1313/zh-cn/competition-event/data-ai/data-visualization/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/zh-cn/competition-event/data-ai/data-visualization/</guid>
+      <description>
+        
+        
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>用户画像</title>
+      <link>http://localhost:1313/zh-cn/competition-event/data-ai/user-profiling/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/zh-cn/competition-event/data-ai/user-profiling/</guid>
+      <description>
+        
+        
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>表格建模</title>
+      <link>http://localhost:1313/zh-cn/competition-event/data-ai/tabular-modeling/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/zh-cn/competition-event/data-ai/tabular-modeling/</guid>
+      <description>
+        
+        
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>推荐排序</title>
+      <link>http://localhost:1313/zh-cn/competition-event/data-ai/recommendation-ranking/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/zh-cn/competition-event/data-ai/recommendation-ranking/</guid>
+      <description>
+        
+        
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>搜索算法</title>
+      <link>http://localhost:1313/zh-cn/competition-event/data-ai/search-algorithms/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/zh-cn/competition-event/data-ai/search-algorithms/</guid>
+      <description>
+        
+        
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>因果推断</title>
+      <link>http://localhost:1313/zh-cn/competition-event/data-ai/causal-inference/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/zh-cn/competition-event/data-ai/causal-inference/</guid>
+      <description>
+        
+        
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>异常检测</title>
+      <link>http://localhost:1313/zh-cn/competition-event/data-ai/anomaly-detection/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/zh-cn/competition-event/data-ai/anomaly-detection/</guid>
+      <description>
+        
+        
+        
+      </description>
+    </item>
+    
+  </channel>
+</rss>

@@ -14,28 +14,52 @@
                 href="http://localhost:1313/core-direction/"
                 />
   </url><url>
-    <loc>http://localhost:1313/competition-event/alibaba-tianchi/</loc>
+    <loc>http://localhost:1313/knowledge-base/mlops/overview/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh-cn"
-                href="http://localhost:1313/zh-cn/competition-event/alibaba-tianchi/"
+                href="http://localhost:1313/zh-cn/knowledge-base/mlops/overview/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="http://localhost:1313/competition-event/alibaba-tianchi/"
+                href="http://localhost:1313/knowledge-base/mlops/overview/"
                 />
   </url><url>
-    <loc>http://localhost:1313/competition-event/kaggle/</loc>
+    <loc>http://localhost:1313/knowledge-base/programming-data-stack/overview/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh-cn"
-                href="http://localhost:1313/zh-cn/competition-event/kaggle/"
+                href="http://localhost:1313/zh-cn/knowledge-base/programming-data-stack/overview/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="http://localhost:1313/competition-event/kaggle/"
+                href="http://localhost:1313/knowledge-base/programming-data-stack/overview/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/knowledge-base/data-analysis/overview/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/knowledge-base/data-analysis/overview/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/knowledge-base/data-analysis/overview/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/competition-event/data-ai/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/competition-event/data-ai/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/competition-event/data-ai/"
                 />
   </url><url>
     <loc>http://localhost:1313/core-direction/ai-business/</loc>
@@ -50,6 +74,66 @@
                 href="http://localhost:1313/core-direction/ai-business/"
                 />
   </url><url>
+    <loc>http://localhost:1313/knowledge-base/math-foundations/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/knowledge-base/math-foundations/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/knowledge-base/math-foundations/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/knowledge-base/math-foundations/overview/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/knowledge-base/math-foundations/overview/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/knowledge-base/math-foundations/overview/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/knowledge-base/nlp/overview/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/knowledge-base/nlp/overview/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/knowledge-base/nlp/overview/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/knowledge-base/rag/overview/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/knowledge-base/rag/overview/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/knowledge-base/rag/overview/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/competition-event/perception-ai/video-understanding/abnormal-behavior-detection-in-public-video/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/competition-event/perception-ai/video-understanding/abnormal-behavior-detection-in-public-video/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/competition-event/perception-ai/video-understanding/abnormal-behavior-detection-in-public-video/"
+                />
+  </url><url>
     <loc>http://localhost:1313/about/</loc>
     <xhtml:link
                 rel="alternate"
@@ -62,28 +146,292 @@
                 href="http://localhost:1313/about/"
                 />
   </url><url>
-    <loc>http://localhost:1313/competition-event/systems/data-platform/</loc>
+    <loc>http://localhost:1313/competition-event/decision-ai/planning-scheduling/airline-crew-rostering/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh-cn"
-                href="http://localhost:1313/zh-cn/competition-event/systems/data-platform/"
+                href="http://localhost:1313/zh-cn/competition-event/decision-ai/planning-scheduling/airline-crew-rostering/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="http://localhost:1313/competition-event/systems/data-platform/"
+                href="http://localhost:1313/competition-event/decision-ai/planning-scheduling/airline-crew-rostering/"
                 />
   </url><url>
-    <loc>http://localhost:1313/competition-event/systems/</loc>
+    <loc>http://localhost:1313/competition-event/data-ai/anomaly-detection/anti-fraud-rule-mining-for-financial-transactions/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh-cn"
-                href="http://localhost:1313/zh-cn/competition-event/systems/"
+                href="http://localhost:1313/zh-cn/competition-event/data-ai/anomaly-detection/anti-fraud-rule-mining-for-financial-transactions/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="http://localhost:1313/competition-event/systems/"
+                href="http://localhost:1313/competition-event/data-ai/anomaly-detection/anti-fraud-rule-mining-for-financial-transactions/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/competition-event/data-ai/causal-inference/attribution-of-a-sharp-drop-in-e-commerce-conversion/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/competition-event/data-ai/causal-inference/attribution-of-a-sharp-drop-in-e-commerce-conversion/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/competition-event/data-ai/causal-inference/attribution-of-a-sharp-drop-in-e-commerce-conversion/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/competition-event/cognitive-ai/ai-agents/automated-data-analysis-agent/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/competition-event/cognitive-ai/ai-agents/automated-data-analysis-agent/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/competition-event/cognitive-ai/ai-agents/automated-data-analysis-agent/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/competition-event/cognitive-ai/text-generation/automated-long-form-report-generation/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/competition-event/cognitive-ai/text-generation/automated-long-form-report-generation/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/competition-event/cognitive-ai/text-generation/automated-long-form-report-generation/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/competition-event/data-ai/user-profiling/bank-high-net-worth-customer-profiling/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/competition-event/data-ai/user-profiling/bank-high-net-worth-customer-profiling/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/competition-event/data-ai/user-profiling/bank-high-net-worth-customer-profiling/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/competition-event/data-ai/tabular-modeling/credit-scoring-with-xgboost/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/competition-event/data-ai/tabular-modeling/credit-scoring-with-xgboost/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/competition-event/data-ai/tabular-modeling/credit-scoring-with-xgboost/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/platforms/data-platform/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/platforms/data-platform/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/platforms/data-platform/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/competition-event/data-ai/data-visualization/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/competition-event/data-ai/data-visualization/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/competition-event/data-ai/data-visualization/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/competition-event/data-ai/recommendation-ranking/e-commerce-recommendation-retrieval-and-ranking/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/competition-event/data-ai/recommendation-ranking/e-commerce-recommendation-retrieval-and-ranking/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/competition-event/data-ai/recommendation-ranking/e-commerce-recommendation-retrieval-and-ranking/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/competition-event/data-ai/data-visualization/enterprise-bi-dashboard/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/competition-event/data-ai/data-visualization/enterprise-bi-dashboard/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/competition-event/data-ai/data-visualization/enterprise-bi-dashboard/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/competition-event/cognitive-ai/rag-architecture/enterprise-private-knowledge-base-q-a/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/competition-event/cognitive-ai/rag-architecture/enterprise-private-knowledge-base-q-a/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/competition-event/cognitive-ai/rag-architecture/enterprise-private-knowledge-base-q-a/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/competition-event/perception-ai/image-recognition/facial-recognition-access-control/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/competition-event/perception-ai/image-recognition/facial-recognition-access-control/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/competition-event/perception-ai/image-recognition/facial-recognition-access-control/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/competition-event/cognitive-ai/llm-fine-tuning/fine-tuning-an-llm-for-healthcare/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/competition-event/cognitive-ai/llm-fine-tuning/fine-tuning-an-llm-for-healthcare/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/competition-event/cognitive-ai/llm-fine-tuning/fine-tuning-an-llm-for-healthcare/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/competition-event/cognitive-ai/multimodal-fusion/image-text-cross-modal-retrieval/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/competition-event/cognitive-ai/multimodal-fusion/image-text-cross-modal-retrieval/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/competition-event/cognitive-ai/multimodal-fusion/image-text-cross-modal-retrieval/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/competition-event/decision-ai/operations-optimization/intelligent-warehouse-scheduling/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/competition-event/decision-ai/operations-optimization/intelligent-warehouse-scheduling/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/competition-event/decision-ai/operations-optimization/intelligent-warehouse-scheduling/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/competition-event/decision-ai/simulation-contests/kaggle-quantitative-trading-simulation/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/competition-event/decision-ai/simulation-contests/kaggle-quantitative-trading-simulation/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/competition-event/decision-ai/simulation-contests/kaggle-quantitative-trading-simulation/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/competition-event/cognitive-ai/information-extraction/key-information-extraction-from-bidding-documents/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/competition-event/cognitive-ai/information-extraction/key-information-extraction-from-bidding-documents/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/competition-event/cognitive-ai/information-extraction/key-information-extraction-from-bidding-documents/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/competition-event/cognitive-ai/llm-evaluation/llm-hallucination-benchmark/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/competition-event/cognitive-ai/llm-evaluation/llm-hallucination-benchmark/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/competition-event/cognitive-ai/llm-evaluation/llm-hallucination-benchmark/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/competition-event/decision-ai/reinforcement-learning/lux-ai-resource-competition/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/competition-event/decision-ai/reinforcement-learning/lux-ai-resource-competition/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/competition-event/decision-ai/reinforcement-learning/lux-ai-resource-competition/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/competition-event/perception-ai/ocr/ocr-for-invoices-and-id-documents/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/competition-event/perception-ai/ocr/ocr-for-invoices-and-id-documents/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/competition-event/perception-ai/ocr/ocr-for-invoices-and-id-documents/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/competition-event/perception-ai/speech-recognition-asr/real-time-speech-transcription-engine/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/competition-event/perception-ai/speech-recognition-asr/real-time-speech-transcription-engine/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/competition-event/perception-ai/speech-recognition-asr/real-time-speech-transcription-engine/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/competition-event/cognitive-ai/text-classification/sentiment-analysis-and-classification-for-public-opinion/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/competition-event/cognitive-ai/text-classification/sentiment-analysis-and-classification-for-public-opinion/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/competition-event/cognitive-ai/text-classification/sentiment-analysis-and-classification-for-public-opinion/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/competition-event/cognitive-ai/video-generation/short-video-generation-with-a-sora-style-architecture/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/competition-event/cognitive-ai/video-generation/short-video-generation-with-a-sora-style-architecture/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/competition-event/cognitive-ai/video-generation/short-video-generation-with-a-sora-style-architecture/"
                 />
   </url><url>
     <loc>http://localhost:1313/competition-event/projects/structured-extraction/</loc>
@@ -98,28 +446,124 @@
                 href="http://localhost:1313/competition-event/projects/structured-extraction/"
                 />
   </url><url>
-    <loc>http://localhost:1313/knowledge-base/ai-basic/</loc>
+    <loc>http://localhost:1313/competition-event/cognitive-ai/image-generation/style-transfer-with-stable-diffusion/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh-cn"
-                href="http://localhost:1313/zh-cn/knowledge-base/ai-basic/"
+                href="http://localhost:1313/zh-cn/competition-event/cognitive-ai/image-generation/style-transfer-with-stable-diffusion/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="http://localhost:1313/knowledge-base/ai-basic/"
+                href="http://localhost:1313/competition-event/cognitive-ai/image-generation/style-transfer-with-stable-diffusion/"
                 />
   </url><url>
-    <loc>http://localhost:1313/knowledge-base/mlops/</loc>
+    <loc>http://localhost:1313/competition-event/perception-ai/image-segmentation/tumor-segmentation-in-medical-imaging/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh-cn"
-                href="http://localhost:1313/zh-cn/knowledge-base/mlops/"
+                href="http://localhost:1313/zh-cn/competition-event/perception-ai/image-segmentation/tumor-segmentation-in-medical-imaging/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="http://localhost:1313/knowledge-base/mlops/"
+                href="http://localhost:1313/competition-event/perception-ai/image-segmentation/tumor-segmentation-in-medical-imaging/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/competition-event/data-ai/search-algorithms/vertical-site-search-engine/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/competition-event/data-ai/search-algorithms/vertical-site-search-engine/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/competition-event/data-ai/search-algorithms/vertical-site-search-engine/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/competition-event/perception-ai/object-detection/yolo-model-for-industrial-defect-inspection/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/competition-event/perception-ai/object-detection/yolo-model-for-industrial-defect-inspection/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/competition-event/perception-ai/object-detection/yolo-model-for-industrial-defect-inspection/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/knowledge-base/computer-vision/overview/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/knowledge-base/computer-vision/overview/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/knowledge-base/computer-vision/overview/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/knowledge-base/machine-learning/overview/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/knowledge-base/machine-learning/overview/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/knowledge-base/machine-learning/overview/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/knowledge-base/agent-context/overview/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/knowledge-base/agent-context/overview/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/knowledge-base/agent-context/overview/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/knowledge-base/llm-fundamentals/overview/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/knowledge-base/llm-fundamentals/overview/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/knowledge-base/llm-fundamentals/overview/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/knowledge-base/deep-learning/overview/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/knowledge-base/deep-learning/overview/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/knowledge-base/deep-learning/overview/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/knowledge-base/data-engineering/overview/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/knowledge-base/data-engineering/overview/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/knowledge-base/data-engineering/overview/"
                 />
   </url><url>
     <loc>http://localhost:1313/core-direction/ai-productization/</loc>
@@ -134,16 +578,40 @@
                 href="http://localhost:1313/core-direction/ai-productization/"
                 />
   </url><url>
-    <loc>http://localhost:1313/competition-event/systems/ai-training-platform/</loc>
+    <loc>http://localhost:1313/knowledge-base/programming-data-stack/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh-cn"
-                href="http://localhost:1313/zh-cn/competition-event/systems/ai-training-platform/"
+                href="http://localhost:1313/zh-cn/knowledge-base/programming-data-stack/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="http://localhost:1313/competition-event/systems/ai-training-platform/"
+                href="http://localhost:1313/knowledge-base/programming-data-stack/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/platforms/ai-training-platform/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/platforms/ai-training-platform/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/platforms/ai-training-platform/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/competition-event/decision-ai/operations-optimization/auction-mechanism-design-and-pricing/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/competition-event/decision-ai/operations-optimization/auction-mechanism-design-and-pricing/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/competition-event/decision-ai/operations-optimization/auction-mechanism-design-and-pricing/"
                 />
   </url><url>
     <loc>http://localhost:1313/competition-event/projects/enterprise-rag/</loc>
@@ -158,16 +626,16 @@
                 href="http://localhost:1313/competition-event/projects/enterprise-rag/"
                 />
   </url><url>
-    <loc>http://localhost:1313/competition-event/projects/</loc>
+    <loc>http://localhost:1313/competition-event/data-ai/data-visualization/global-supply-chain-risk-graph/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh-cn"
-                href="http://localhost:1313/zh-cn/competition-event/projects/"
+                href="http://localhost:1313/zh-cn/competition-event/data-ai/data-visualization/global-supply-chain-risk-graph/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="http://localhost:1313/competition-event/projects/"
+                href="http://localhost:1313/competition-event/data-ai/data-visualization/global-supply-chain-risk-graph/"
                 />
   </url><url>
     <loc>http://localhost:1313/knowledge-base/</loc>
@@ -182,6 +650,42 @@
                 href="http://localhost:1313/knowledge-base/"
                 />
   </url><url>
+    <loc>http://localhost:1313/competition-event/data-ai/user-profiling/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/competition-event/data-ai/user-profiling/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/competition-event/data-ai/user-profiling/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/competition-event/cognitive-ai/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/competition-event/cognitive-ai/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/competition-event/cognitive-ai/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/knowledge-base/data-analysis/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/knowledge-base/data-analysis/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/knowledge-base/data-analysis/"
+                />
+  </url><url>
     <loc>http://localhost:1313/core-direction/edge-ai/</loc>
     <xhtml:link
                 rel="alternate"
@@ -194,28 +698,16 @@
                 href="http://localhost:1313/core-direction/edge-ai/"
                 />
   </url><url>
-    <loc>http://localhost:1313/knowledge-base/algorithm-code/</loc>
+    <loc>http://localhost:1313/platforms/mlops-platform/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh-cn"
-                href="http://localhost:1313/zh-cn/knowledge-base/algorithm-code/"
+                href="http://localhost:1313/zh-cn/platforms/mlops-platform/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="http://localhost:1313/knowledge-base/algorithm-code/"
-                />
-  </url><url>
-    <loc>http://localhost:1313/competition-event/systems/mlops-platform/</loc>
-    <xhtml:link
-                rel="alternate"
-                hreflang="zh-cn"
-                href="http://localhost:1313/zh-cn/competition-event/systems/mlops-platform/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="http://localhost:1313/competition-event/systems/mlops-platform/"
+                href="http://localhost:1313/platforms/mlops-platform/"
                 />
   </url><url>
     <loc>http://localhost:1313/competition-event/projects/multi-tool-agent/</loc>
@@ -230,28 +722,28 @@
                 href="http://localhost:1313/competition-event/projects/multi-tool-agent/"
                 />
   </url><url>
-    <loc>http://localhost:1313/competition-event/systems/application-platform/</loc>
+    <loc>http://localhost:1313/competition-event/data-ai/tabular-modeling/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh-cn"
-                href="http://localhost:1313/zh-cn/competition-event/systems/application-platform/"
+                href="http://localhost:1313/zh-cn/competition-event/data-ai/tabular-modeling/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="http://localhost:1313/competition-event/systems/application-platform/"
+                href="http://localhost:1313/competition-event/data-ai/tabular-modeling/"
                 />
   </url><url>
-    <loc>http://localhost:1313/competition-event/projects/on-device-small-model/</loc>
+    <loc>http://localhost:1313/competition-event/perception-ai/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh-cn"
-                href="http://localhost:1313/zh-cn/competition-event/projects/on-device-small-model/"
+                href="http://localhost:1313/zh-cn/competition-event/perception-ai/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="http://localhost:1313/competition-event/projects/on-device-small-model/"
+                href="http://localhost:1313/competition-event/perception-ai/"
                 />
   </url><url>
     <loc>http://localhost:1313/competition-event/</loc>
@@ -266,6 +758,78 @@
                 href="http://localhost:1313/competition-event/"
                 />
   </url><url>
+    <loc>http://localhost:1313/competition-event/decision-ai/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/competition-event/decision-ai/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/competition-event/decision-ai/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/platforms/application-platform/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/platforms/application-platform/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/platforms/application-platform/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/competition-event/projects/on-device-small-model/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/competition-event/projects/on-device-small-model/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/competition-event/projects/on-device-small-model/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/knowledge-base/data-engineering/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/knowledge-base/data-engineering/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/knowledge-base/data-engineering/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/platforms/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/platforms/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/platforms/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/competition-event/data-ai/recommendation-ranking/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/competition-event/data-ai/recommendation-ranking/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/competition-event/data-ai/recommendation-ranking/"
+                />
+  </url><url>
     <loc>http://localhost:1313/competition-event/projects/vertical-finetune/</loc>
     <xhtml:link
                 rel="alternate"
@@ -276,6 +840,18 @@
                 rel="alternate"
                 hreflang="en"
                 href="http://localhost:1313/competition-event/projects/vertical-finetune/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/knowledge-base/machine-learning/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/knowledge-base/machine-learning/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/knowledge-base/machine-learning/"
                 />
   </url><url>
     <loc>http://localhost:1313/competition-event/projects/distributed-training/</loc>
@@ -290,6 +866,54 @@
                 href="http://localhost:1313/competition-event/projects/distributed-training/"
                 />
   </url><url>
+    <loc>http://localhost:1313/competition-event/data-ai/search-algorithms/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/competition-event/data-ai/search-algorithms/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/competition-event/data-ai/search-algorithms/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/knowledge-base/deep-learning/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/knowledge-base/deep-learning/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/knowledge-base/deep-learning/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/knowledge-base/nlp/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/knowledge-base/nlp/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/knowledge-base/nlp/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/competition-event/data-ai/causal-inference/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/competition-event/data-ai/causal-inference/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/competition-event/data-ai/causal-inference/"
+                />
+  </url><url>
     <loc>http://localhost:1313/competition-event/projects/inference-serving/</loc>
     <xhtml:link
                 rel="alternate"
@@ -300,6 +924,18 @@
                 rel="alternate"
                 hreflang="en"
                 href="http://localhost:1313/competition-event/projects/inference-serving/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/competition-event/data-ai/anomaly-detection/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/competition-event/data-ai/anomaly-detection/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/competition-event/data-ai/anomaly-detection/"
                 />
   </url><url>
     <loc>http://localhost:1313/competition-event/projects/edge-deployment/</loc>
@@ -314,6 +950,18 @@
                 href="http://localhost:1313/competition-event/projects/edge-deployment/"
                 />
   </url><url>
+    <loc>http://localhost:1313/knowledge-base/computer-vision/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/knowledge-base/computer-vision/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/knowledge-base/computer-vision/"
+                />
+  </url><url>
     <loc>http://localhost:1313/competition-event/projects/observability/</loc>
     <xhtml:link
                 rel="alternate"
@@ -325,6 +973,310 @@
                 hreflang="en"
                 href="http://localhost:1313/competition-event/projects/observability/"
                 />
+  </url><url>
+    <loc>http://localhost:1313/knowledge-base/llm-fundamentals/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/knowledge-base/llm-fundamentals/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/knowledge-base/llm-fundamentals/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/knowledge-base/rag/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/knowledge-base/rag/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/knowledge-base/rag/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/competition-event/cognitive-ai/text-generation/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/competition-event/cognitive-ai/text-generation/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/competition-event/cognitive-ai/text-generation/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/competition-event/cognitive-ai/image-generation/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/competition-event/cognitive-ai/image-generation/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/competition-event/cognitive-ai/image-generation/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/knowledge-base/agent-context/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/knowledge-base/agent-context/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/knowledge-base/agent-context/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/knowledge-base/mlops/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/knowledge-base/mlops/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/knowledge-base/mlops/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/competition-event/cognitive-ai/video-generation/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/competition-event/cognitive-ai/video-generation/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/competition-event/cognitive-ai/video-generation/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/competition-event/cognitive-ai/multimodal-fusion/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/competition-event/cognitive-ai/multimodal-fusion/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/competition-event/cognitive-ai/multimodal-fusion/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/competition-event/cognitive-ai/rag-architecture/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/competition-event/cognitive-ai/rag-architecture/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/competition-event/cognitive-ai/rag-architecture/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/competition-event/cognitive-ai/ai-agents/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/competition-event/cognitive-ai/ai-agents/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/competition-event/cognitive-ai/ai-agents/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/competition-event/cognitive-ai/llm-fine-tuning/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/competition-event/cognitive-ai/llm-fine-tuning/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/competition-event/cognitive-ai/llm-fine-tuning/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/competition-event/cognitive-ai/model-serving/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/competition-event/cognitive-ai/model-serving/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/competition-event/cognitive-ai/model-serving/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/competition-event/cognitive-ai/llm-evaluation/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/competition-event/cognitive-ai/llm-evaluation/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/competition-event/cognitive-ai/llm-evaluation/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/competition-event/cognitive-ai/text-classification/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/competition-event/cognitive-ai/text-classification/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/competition-event/cognitive-ai/text-classification/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/competition-event/cognitive-ai/information-extraction/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/competition-event/cognitive-ai/information-extraction/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/competition-event/cognitive-ai/information-extraction/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/competition-event/perception-ai/image-recognition/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/competition-event/perception-ai/image-recognition/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/competition-event/perception-ai/image-recognition/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/competition-event/perception-ai/object-detection/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/competition-event/perception-ai/object-detection/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/competition-event/perception-ai/object-detection/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/competition-event/perception-ai/image-segmentation/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/competition-event/perception-ai/image-segmentation/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/competition-event/perception-ai/image-segmentation/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/competition-event/perception-ai/ocr/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/competition-event/perception-ai/ocr/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/competition-event/perception-ai/ocr/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/competition-event/perception-ai/video-understanding/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/competition-event/perception-ai/video-understanding/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/competition-event/perception-ai/video-understanding/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/competition-event/perception-ai/speech-recognition-asr/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/competition-event/perception-ai/speech-recognition-asr/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/competition-event/perception-ai/speech-recognition-asr/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/competition-event/decision-ai/reinforcement-learning/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/competition-event/decision-ai/reinforcement-learning/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/competition-event/decision-ai/reinforcement-learning/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/competition-event/decision-ai/operations-optimization/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/competition-event/decision-ai/operations-optimization/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/competition-event/decision-ai/operations-optimization/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/competition-event/decision-ai/planning-scheduling/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/competition-event/decision-ai/planning-scheduling/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/competition-event/decision-ai/planning-scheduling/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/competition-event/decision-ai/simulation-contests/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="http://localhost:1313/zh-cn/competition-event/decision-ai/simulation-contests/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/competition-event/decision-ai/simulation-contests/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/tags/ai-agents/</loc>
+  </url><url>
+    <loc>http://localhost:1313/tags/anomaly-detectionknowledge-graph/</loc>
   </url><url>
     <loc>http://localhost:1313/categories/</loc>
     <xhtml:link
@@ -338,6 +1290,12 @@
                 href="http://localhost:1313/categories/"
                 />
   </url><url>
+    <loc>http://localhost:1313/tags/causal-inference/</loc>
+  </url><url>
+    <loc>http://localhost:1313/tags/data-visualization/</loc>
+  </url><url>
+    <loc>http://localhost:1313/tags/data-visualizationknowledge-graph/</loc>
+  </url><url>
     <loc>http://localhost:1313/</loc>
     <xhtml:link
                 rel="alternate"
@@ -350,6 +1308,42 @@
                 href="http://localhost:1313/"
                 />
   </url><url>
+    <loc>http://localhost:1313/tags/image-generation/</loc>
+  </url><url>
+    <loc>http://localhost:1313/tags/image-recognition/</loc>
+  </url><url>
+    <loc>http://localhost:1313/tags/image-segmentation/</loc>
+  </url><url>
+    <loc>http://localhost:1313/tags/information-extraction/</loc>
+  </url><url>
+    <loc>http://localhost:1313/tags/llm-evaluationprompt-engineering/</loc>
+  </url><url>
+    <loc>http://localhost:1313/tags/llm-fine-tuning/</loc>
+  </url><url>
+    <loc>http://localhost:1313/tags/multimodal-fusion/</loc>
+  </url><url>
+    <loc>http://localhost:1313/tags/object-detection/</loc>
+  </url><url>
+    <loc>http://localhost:1313/tags/ocr/</loc>
+  </url><url>
+    <loc>http://localhost:1313/tags/operations-optimization/</loc>
+  </url><url>
+    <loc>http://localhost:1313/tags/planning--schedulingoperations-optimization/</loc>
+  </url><url>
+    <loc>http://localhost:1313/tags/rag-architecture/</loc>
+  </url><url>
+    <loc>http://localhost:1313/tags/recommendation--ranking/</loc>
+  </url><url>
+    <loc>http://localhost:1313/tags/reinforcement-learningsimulation-contests/</loc>
+  </url><url>
+    <loc>http://localhost:1313/tags/search-algorithms/</loc>
+  </url><url>
+    <loc>http://localhost:1313/tags/simulation-contestsreinforcement-learning/</loc>
+  </url><url>
+    <loc>http://localhost:1313/tags/speech-recognition-asr/</loc>
+  </url><url>
+    <loc>http://localhost:1313/tags/tabular-modeling/</loc>
+  </url><url>
     <loc>http://localhost:1313/tags/</loc>
     <xhtml:link
                 rel="alternate"
@@ -361,5 +1355,15 @@
                 hreflang="en"
                 href="http://localhost:1313/tags/"
                 />
+  </url><url>
+    <loc>http://localhost:1313/tags/text-classification/</loc>
+  </url><url>
+    <loc>http://localhost:1313/tags/text-generation/</loc>
+  </url><url>
+    <loc>http://localhost:1313/tags/user-profiling/</loc>
+  </url><url>
+    <loc>http://localhost:1313/tags/video-generation/</loc>
+  </url><url>
+    <loc>http://localhost:1313/tags/video-understanding/</loc>
   </url>
 </urlset>

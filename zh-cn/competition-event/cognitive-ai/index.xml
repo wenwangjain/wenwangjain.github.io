@@ -1,0 +1,161 @@
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>从数据到AI工程的实战探索 – 🧠 认知智能</title>
+    <link>http://localhost:1313/zh-cn/competition-event/cognitive-ai/</link>
+    <description>Recent content in 🧠 认知智能 on 从数据到AI工程的实战探索</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>zh-cn</language>
+    
+	  <atom:link href="http://localhost:1313/zh-cn/competition-event/cognitive-ai/index.xml" rel="self" type="application/rss+xml" />
+    
+    
+      
+        
+      
+    
+    
+    <item>
+      <title>文本生成</title>
+      <link>http://localhost:1313/zh-cn/competition-event/cognitive-ai/text-generation/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/zh-cn/competition-event/cognitive-ai/text-generation/</guid>
+      <description>
+        
+        
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>图像生成</title>
+      <link>http://localhost:1313/zh-cn/competition-event/cognitive-ai/image-generation/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/zh-cn/competition-event/cognitive-ai/image-generation/</guid>
+      <description>
+        
+        
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>视频生成</title>
+      <link>http://localhost:1313/zh-cn/competition-event/cognitive-ai/video-generation/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/zh-cn/competition-event/cognitive-ai/video-generation/</guid>
+      <description>
+        
+        
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>多模态融合</title>
+      <link>http://localhost:1313/zh-cn/competition-event/cognitive-ai/multimodal-fusion/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/zh-cn/competition-event/cognitive-ai/multimodal-fusion/</guid>
+      <description>
+        
+        
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>RAG架构</title>
+      <link>http://localhost:1313/zh-cn/competition-event/cognitive-ai/rag-architecture/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/zh-cn/competition-event/cognitive-ai/rag-architecture/</guid>
+      <description>
+        
+        
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Agent智能体</title>
+      <link>http://localhost:1313/zh-cn/competition-event/cognitive-ai/ai-agents/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/zh-cn/competition-event/cognitive-ai/ai-agents/</guid>
+      <description>
+        
+        
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>LLM微调</title>
+      <link>http://localhost:1313/zh-cn/competition-event/cognitive-ai/llm-fine-tuning/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/zh-cn/competition-event/cognitive-ai/llm-fine-tuning/</guid>
+      <description>
+        
+        
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>推理与部署</title>
+      <link>http://localhost:1313/zh-cn/competition-event/cognitive-ai/model-serving/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/zh-cn/competition-event/cognitive-ai/model-serving/</guid>
+      <description>
+        
+        
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>大模型评测</title>
+      <link>http://localhost:1313/zh-cn/competition-event/cognitive-ai/llm-evaluation/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/zh-cn/competition-event/cognitive-ai/llm-evaluation/</guid>
+      <description>
+        
+        
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>文本分类</title>
+      <link>http://localhost:1313/zh-cn/competition-event/cognitive-ai/text-classification/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/zh-cn/competition-event/cognitive-ai/text-classification/</guid>
+      <description>
+        
+        
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>信息抽取</title>
+      <link>http://localhost:1313/zh-cn/competition-event/cognitive-ai/information-extraction/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/zh-cn/competition-event/cognitive-ai/information-extraction/</guid>
+      <description>
+        
+        
+        
+      </description>
+    </item>
+    
+  </channel>
+</rss>

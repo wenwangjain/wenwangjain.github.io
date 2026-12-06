@@ -1,78 +1,25 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>From Data to AI Engineering: A Practical Exploration – Hands-On Projects</title>
-    <link>http://localhost:62975/competition-event/projects/</link>
+    <link>http://localhost:1313/competition-event/projects/</link>
     <description>Recent content in Hands-On Projects on From Data to AI Engineering: A Practical Exploration</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     
-	  <atom:link href="http://localhost:62975/competition-event/projects/index.xml" rel="self" type="application/rss+xml" />
+	  <atom:link href="http://localhost:1313/competition-event/projects/index.xml" rel="self" type="application/rss+xml" />
     
     
       
         
       
     
-    
-    <item>
-      <title>Structured Extraction</title>
-      <link>http://localhost:62975/competition-event/projects/structured-extraction/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>http://localhost:62975/competition-event/projects/structured-extraction/</guid>
-      <description>
-        
-        
-        &lt;h1&gt;Structured Extraction&lt;/h1&gt;&lt;blockquote&gt;
-  &lt;p&gt;🚧 &lt;strong&gt;Status: Planned&lt;/strong&gt; — This project is about to start. The page will be updated as the hands-on work progresses.&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;&lt;strong&gt;Positioning:&lt;/strong&gt; Making the model obediently output JSON&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Core goal:&lt;/strong&gt; Master prompt engineering and output constraints&lt;/p&gt;
-&lt;h2&gt;Project Spec&lt;span class=&#34;hx:absolute hx:-mt-20&#34; id=&#34;project-spec&#34;&gt;&lt;/span&gt;
-    &lt;a href=&#34;#project-spec&#34; class=&#34;subheading-anchor&#34; aria-label=&#34;Permalink for this section&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;table&gt;
-  &lt;thead&gt;
-      &lt;tr&gt;
-          &lt;th&gt;Item&lt;/th&gt;
-          &lt;th&gt;Detail&lt;/th&gt;
-      &lt;/tr&gt;
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-      &lt;tr&gt;
-          &lt;td&gt;Stage&lt;/td&gt;
-          &lt;td&gt;Application&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;Hardware cost&lt;/td&gt;
-          &lt;td&gt;$0 (free API)&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;Duration&lt;/td&gt;
-          &lt;td&gt;5 days&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;Scenarios&lt;/td&gt;
-          &lt;td&gt;Resume parsing, contract data entry, ticket classification&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;Role mapping&lt;/td&gt;
-          &lt;td&gt;Junior AI Application Engineer&lt;/td&gt;
-      &lt;/tr&gt;
-  &lt;/tbody&gt;
-&lt;/table&gt;
-&lt;h2&gt;Build Log&lt;span class=&#34;hx:absolute hx:-mt-20&#34; id=&#34;build-log&#34;&gt;&lt;/span&gt;
-    &lt;a href=&#34;#build-log&#34; class=&#34;subheading-anchor&#34; aria-label=&#34;Permalink for this section&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;(To be updated)&lt;/p&gt;
-&lt;h2&gt;Lessons Learned&lt;span class=&#34;hx:absolute hx:-mt-20&#34; id=&#34;lessons-learned&#34;&gt;&lt;/span&gt;
-    &lt;a href=&#34;#lessons-learned&#34; class=&#34;subheading-anchor&#34; aria-label=&#34;Permalink for this section&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;(To be updated)&lt;/p&gt;
-
-      </description>
-    </item>
     
     <item>
       <title>Enterprise RAG</title>
-      <link>http://localhost:62975/competition-event/projects/enterprise-rag/</link>
+      <link>http://localhost:1313/competition-event/projects/enterprise-rag/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       
-      <guid>http://localhost:62975/competition-event/projects/enterprise-rag/</guid>
+      <guid>http://localhost:1313/competition-event/projects/enterprise-rag/</guid>
       <description>
         
         
@@ -122,10 +69,10 @@
     
     <item>
       <title>Multi-Tool Agent</title>
-      <link>http://localhost:62975/competition-event/projects/multi-tool-agent/</link>
+      <link>http://localhost:1313/competition-event/projects/multi-tool-agent/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       
-      <guid>http://localhost:62975/competition-event/projects/multi-tool-agent/</guid>
+      <guid>http://localhost:1313/competition-event/projects/multi-tool-agent/</guid>
       <description>
         
         
@@ -175,10 +122,10 @@
     
     <item>
       <title>On-Device Small Model</title>
-      <link>http://localhost:62975/competition-event/projects/on-device-small-model/</link>
+      <link>http://localhost:1313/competition-event/projects/on-device-small-model/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       
-      <guid>http://localhost:62975/competition-event/projects/on-device-small-model/</guid>
+      <guid>http://localhost:1313/competition-event/projects/on-device-small-model/</guid>
       <description>
         
         
@@ -228,10 +175,10 @@
     
     <item>
       <title>Vertical Fine-Tuning</title>
-      <link>http://localhost:62975/competition-event/projects/vertical-finetune/</link>
+      <link>http://localhost:1313/competition-event/projects/vertical-finetune/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       
-      <guid>http://localhost:62975/competition-event/projects/vertical-finetune/</guid>
+      <guid>http://localhost:1313/competition-event/projects/vertical-finetune/</guid>
       <description>
         
         
@@ -281,10 +228,10 @@
     
     <item>
       <title>Distributed Training</title>
-      <link>http://localhost:62975/competition-event/projects/distributed-training/</link>
+      <link>http://localhost:1313/competition-event/projects/distributed-training/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       
-      <guid>http://localhost:62975/competition-event/projects/distributed-training/</guid>
+      <guid>http://localhost:1313/competition-event/projects/distributed-training/</guid>
       <description>
         
         
@@ -334,10 +281,10 @@
     
     <item>
       <title>Inference Serving</title>
-      <link>http://localhost:62975/competition-event/projects/inference-serving/</link>
+      <link>http://localhost:1313/competition-event/projects/inference-serving/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       
-      <guid>http://localhost:62975/competition-event/projects/inference-serving/</guid>
+      <guid>http://localhost:1313/competition-event/projects/inference-serving/</guid>
       <description>
         
         
@@ -387,10 +334,10 @@
     
     <item>
       <title>Edge Deployment</title>
-      <link>http://localhost:62975/competition-event/projects/edge-deployment/</link>
+      <link>http://localhost:1313/competition-event/projects/edge-deployment/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       
-      <guid>http://localhost:62975/competition-event/projects/edge-deployment/</guid>
+      <guid>http://localhost:1313/competition-event/projects/edge-deployment/</guid>
       <description>
         
         
@@ -440,10 +387,10 @@
     
     <item>
       <title>Observability</title>
-      <link>http://localhost:62975/competition-event/projects/observability/</link>
+      <link>http://localhost:1313/competition-event/projects/observability/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       
-      <guid>http://localhost:62975/competition-event/projects/observability/</guid>
+      <guid>http://localhost:1313/competition-event/projects/observability/</guid>
       <description>
         
         
